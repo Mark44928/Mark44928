@@ -48,7 +48,7 @@ up 2 years — building NoNameOS, Grub Blasters, and whatever scratches the itch
 
 ---
 
-## 🚀 Start here
+## Start here
 
 | If you want… | Open |
 |---|---|
@@ -234,7 +234,7 @@ Twenty-one standalone repositories, one visual family. Each logo is local to its
 ---
 
 <a id="stack"></a>
-## 🛠️ Tech Stack
+## 🛠 Tech Stack
 
 <div align="center">
 
@@ -281,7 +281,7 @@ Twenty-one standalone repositories, one visual family. Each logo is local to its
 ---
 
 <a id="projects"></a>
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 🎮 Grub Blasters
 **Turn-based artillery in a single dependency-free HTML file.** 2–4 teams blast each other across procedurally generated, fully destructible terrain with 73 IP-safe weapons (bazooka to Major Munch and Halo Strike), a fuel-limited jetpack, floating islands, CPU opponents, shifting wind, a rising sea, hot-seat multiplayer, replay GIF/JSON export, and setup-code sharing with QR codes.
@@ -310,7 +310,7 @@ Twenty-one standalone repositories, one visual family. Each logo is local to its
 
 ---
 
-### 🖥️ NoNameOS · GPL-3.0
+### 🖥 NoNameOS · GPL-3.0
 **A complete OS simulation in one C++17 file.** Interactive shell, virtual filesystem, built-in utilities, Unicode-bordered boot menu, fake GRUB recovery mode, games, deterministic `motd` tips and a machine-checkable `--selftest` — zero external dependencies. Single-file architecture, self-contained complexity, and a genuinely fun way to learn systems concepts.
 
 <img src="https://raw.githubusercontent.com/Mark44928/NoNameOS/main/Screenshot_20260524-150528~2.png" width="520" alt="NoNameOS screenshot" />
@@ -377,7 +377,7 @@ Twenty-one standalone repositories, one visual family. Each logo is local to its
 
 ---
 
-### ⚡ Plusafetch · MIT
+### Plusafetch · MIT
 **A modular C++23 take on fastfetch for Termux** — fastfetch-style A–Z module registry, zero logo, no network, no exceptions. Android OS/host info from the NDK property service (zero subprocess on the default path), `std::jthread` parallel detection, `std::expected` everywhere, zero-allocation string buffers, single-write output — ~23 ms on a Helio P22. Includes `-w/--watch`, a `plusfet` symlink, and threshold alerts (`mem`, `swap`, `disk`, `load`, `battery`) with `--check-alerts`, hooks and cooldowns. Linux fallback included.
 
 [![CI](https://img.shields.io/github/actions/workflow/status/Mark44928/plusafetch/ci.yml?branch=main&label=CI&logo=github&color=7BD88F&style=for-the-badge)](https://github.com/Mark44928/plusafetch/actions/workflows/ci.yml)
@@ -385,7 +385,7 @@ Twenty-one standalone repositories, one visual family. Each logo is local to its
 
 ---
 
-### 🖥️ android12-fastfetch · MIT
+### 🖥 android12-fastfetch · MIT
 **Drop-in fastfetch config for Android 12 and native X11 Termux desktops (XFCE, MATE, LXQt).** Prompted by Android system properties, with no required services beyond the config itself.
 
 [![View Repo](https://img.shields.io/badge/View%20Repo-0C1F17?style=for-the-badge&logo=github&logoColor=7BD88F)](https://github.com/Mark44928/android12-fastfetch)
@@ -446,7 +446,7 @@ Twenty-one standalone repositories, one visual family. Each logo is local to its
 <tr>
 <td width="50%" valign="top">
 
-**⚡ Native first**<br>
+** Native first**<br>
 Prefer solutions that work directly in Termux and Android — no compatibility layer, no emulator.
 
 **🪶 Lean by design**<br>
@@ -511,8 +511,8 @@ Clear steps to reproduce are worth more than a vague bug report — and make fix
 
 🐧 Built a birthday countdown for Linus Torvalds with drifting Tuxes and a confetti party<br><br>
 💣 Packed a turn-based artillery game with a huge weapon roster into one HTML file<br><br>
-🖥️ Wrote an OS simulation — shell, VFS, games — in a single C++17 file<br><br>
-⚡ Built a C++23 system fetch that runs in milliseconds with zero subprocesses
+🖥 Wrote an OS simulation — shell, VFS, games — in a single C++17 file<br><br>
+ Built a C++23 system fetch that runs in milliseconds with zero subprocesses
 
 </td>
 <td width="50%" valign="top">
@@ -551,7 +551,7 @@ Clear steps to reproduce are worth more than a vague bug report — and make fix
 
 <br>
 
-*Found something useful? A ⭐ on the repo is the best thank-you.*
+*Found something useful? A  on the repo is the best thank-you.*
 
 </div>
 
