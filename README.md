@@ -6,7 +6,7 @@ Systems tinkerer. Termux native. I build small, dependency-free tools for the te
 
 ## Projects
 
-- **Games** — [SnakTUI](https://github.com/Mark44928/SnakTUI) · [Grub Blasters](https://github.com/Mark44928/GrubBlastersHTML) · [LinuBirth](https://github.com/Mark44928/LinuBirth) · [TuxMorph](https://github.com/Mark44928/TuxMorph) · [Solvamath](https://github.com/Mark44928/Solvamath)
+- **Games** — [SnakTUI](https://github.com/Mark44928/SnakTUI) · [Grub Blasters](https://github.com/Mark44928/GrubBlastersHTML) · [LinuBirth](https://github.com/Mark44928/LinuBirth) · [TuxMorph](https://github.com/Mark44928/TuxMorph) · [Solvamath](https://github.com/Mark44928/Solvamath) · [PlusaChess](https://github.com/Mark44928/PlusaChess)
 - **Calculators** — [Plusalator](https://github.com/Mark44928/Plusalator) · [Pythonator](https://github.com/Mark44928/Pythonator) · [CalculaHTML](https://github.com/Mark44928/CalculaHTML)
 - **System** — [Plusafetch](https://github.com/Mark44928/Plusafetch) · [NoNameOS](https://github.com/Mark44928/NoNameOS) · [Passagen](https://github.com/Mark44928/Passagen) · [CorexTerm](https://github.com/Mark44928/CorexTerm)
 - **Themes** — [Greenit](https://github.com/Mark44928/Greenit) · [Bluney](https://github.com/Mark44928/Bluney) · [Yellen](https://github.com/Mark44928/Yellen) · [FlufflessPrompt](https://github.com/Mark44928/FlufflessPrompt)
