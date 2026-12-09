@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">M3UonWeb</title>
+  <desc id="d">Minimal M3UonWeb logo: an amber play button in a rounded square and a dark wordmark.</desc>
+  <rect width="1200" height="300" rx="28" fill="#0B0D12"/>
+  <g fill="none" stroke="#F59E0B" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="105" y="80" width="140" height="140" rx="28"/>
+    <path d="M155 122 L215 150 L155 178 Z" fill="#F59E0B" stroke="none"/>
+  </g>
+  <text x="290" y="180" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif" font-size="80" font-weight="650" letter-spacing="-2" fill="#F5F7FA">M3UonWeb</text>
+</svg>
