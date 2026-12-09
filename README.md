@@ -15,7 +15,6 @@ Systems tinkerer. Termux native. I build small, dependency-free tools for the te
 - **Android** — [Easy-Termux-Package-Manager](https://github.com/Mark44928/Easy-Termux-Package-Manager) · [debloat-android-tv](https://github.com/Mark44928/debloat-android-tv) · [android12-fastfetch](https://github.com/Mark44928/android12-fastfetch) · [Android9-audios](https://github.com/Mark44928/Android9-audios)
 - **Weather** — [Weatui](https://github.com/Mark44928/Weatui)
 - **Media** — [M3UonWeb](https://github.com/Mark44928/M3UonWeb) · [live demo](https://mark44928.github.io/M3UonWeb/)
-- **AI** — [FreeChat](https://github.com/Mark44928/FreeChat) · [live demo](https://mark44928.github.io/FreeChat/)
 
 ## Connect
 
