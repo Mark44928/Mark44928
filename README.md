@@ -8,12 +8,6 @@ Systems tinkerer. Termux native. I build small, dependency-free tools for the te
 
 **[Project hub →](https://mark44928.github.io/Mark44928/)** · [GitHub](https://github.com/Mark44928)
 
-<!-- screenshots -->
-
-## Screenshots
-
-![Project hub (live site)](docs/screenshot-web.png)
-
 ## Projects
 
 - **Games** — [SnakTUI](https://github.com/Mark44928/SnakTUI) · [Grub Blasters](https://github.com/Mark44928/GrubBlastersHTML) · [LinuBirth](https://github.com/Mark44928/LinuBirth) · [TuxMorph](https://github.com/Mark44928/TuxMorph) · [Solvamath](https://github.com/Mark44928/Solvamath) · [PlusaChess](https://github.com/Mark44928/PlusaChess)
