@@ -2,6 +2,8 @@
 
 [![Pages](https://github.com/Mark44928/Mark44928/actions/workflows/pages.yml/badge.svg)](https://github.com/Mark44928/Mark44928/actions/workflows/pages.yml)
 
+[![GitHub Stats](https://helio-github-stats.vercel.app/api?username=Mark44928)](https://github.com/Mark44928)
+
 Systems tinkerer. Termux native. I build small, dependency-free tools for the terminal and Android.
 
 **[Project hub →](https://mark44928.github.io/Mark44928/)** · [GitHub](https://github.com/Mark44928)
