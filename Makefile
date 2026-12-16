@@ -14,12 +14,19 @@ export TMPDIR
 
 # Every project card must link somewhere real: a repo URL or a local hub
 # anchor. A card with no href is a dead button on the published page.
+# Then every local (non-http) href/src must point at a file that exists in
+# the tree — the hub and its favicon must ship together.
 check:
 	@missing=0; \
 	for href in $$(grep -oE 'href="[^"]+"' index.html | sed 's/href="//;s/"//'); do \
 		case "$$href" in \
 			http*|mailto:*|assets/*|logos/*|docs/*|*.svg|*.png|*.css|*.js|\#*) ;; \
 			*) echo "suspicious href: $$href"; missing=1 ;; \
+		esac; \
+	done; \
+	for ref in $$(grep -oE '(href|src)="[^"]+"' index.html | sed -E 's/^(href|src)="//; s/"$$//'); do \
+		case "$$ref" in http*|mailto:*|\#*) ;; \
+			*) [ -f "$$ref" ] || { echo "missing local file: $$ref"; missing=1; } ;; \
 		esac; \
 	done; \
 	[ "$$missing" = "0" ] && echo "hub links OK" || exit 1

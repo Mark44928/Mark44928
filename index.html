@@ -4,35 +4,44 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mark44928 — Termux tools, games and themes</title>
-<meta name="description" content="The Mark44928 project hub: dependency-free Termux and Linux tools, terminal games, calculators, themes and offline-first web PWAs.">
+<meta name="description" content="The Mark44928 project hub: a 27-repo family of dependency-free projects — terminal games, calculators, TUI tools, themes and offline-first web apps for Termux, Linux and Android.">
 <meta name="author" content="Mark44928">
 <meta name="theme-color" content="#b45309">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141109">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="canonical" href="https://mark44928.github.io/Mark44928/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mark44928">
 <meta property="og:title" content="Mark44928 — Termux tools, games and themes">
-<meta property="og:description" content="The Mark44928 project hub: dependency-free Termux and Linux tools, terminal games, calculators, themes and offline-first web PWAs.">
+<meta property="og:description" content="The Mark44928 project hub: a 27-repo family of dependency-free projects — terminal games, calculators, TUI tools, themes and offline-first web apps for Termux, Linux and Android.">
 <meta property="og:url" content="https://mark44928.github.io/Mark44928/">
 <meta property="og:image" content="https://mark44928.github.io/Mark44928/docs/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="300">
+<meta property="og:image:alt" content="Mark44928 — green M monogram and wordmark on dark background">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Mark44928 — Termux tools, games and themes">
-<meta name="twitter:description" content="The Mark44928 project hub: dependency-free Termux and Linux tools, terminal games, calculators, themes and offline-first web PWAs.">
+<meta name="twitter:description" content="The Mark44928 project hub: a 27-repo family of dependency-free projects — terminal games, calculators, TUI tools, themes and offline-first web apps for Termux, Linux and Android.">
 <meta name="twitter:image" content="https://mark44928.github.io/Mark44928/docs/og.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Mark44928", "url": "https://mark44928.github.io/Mark44928/", "description": "The Mark44928 project hub: dependency-free Termux and Linux tools, terminal games, calculators, themes and offline-first web PWAs.", "author": {"@type": "Person", "name": "Mark44928", "url": "https://github.com/Mark44928"}, "license": "https://github.com/Mark44928/Mark44928/blob/main/LICENSE"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Mark44928", "url": "https://mark44928.github.io/Mark44928/", "description": "The Mark44928 project hub: a 27-repo family of dependency-free projects — terminal games, calculators, TUI tools, themes and offline-first web apps for Termux, Linux and Android.", "author": {"@type": "Person", "name": "Mark44928", "url": "https://github.com/Mark44928"}, "license": "https://github.com/Mark44928/Mark44928/blob/main/LICENSE"}</script>
 <style>
-  :root{--bg:#f4f1ea;--card:#fffdf9;--fg:#1d1b16;--muted:#6b6558;--accent:#b45309;--line:#e7e1d5}
+  :root{--bg:#f4f1ea;--card:#fffdf9;--fg:#1d1b16;--muted:#6b6558;--accent:#b45309;--line:#e7e1d5;--code-bg:#f0ece2}
+  @media (prefers-color-scheme: dark){
+    :root{--bg:#141109;--card:#1d1a12;--fg:#ede8dc;--muted:#a89f8c;--accent:#e39b3b;--line:#35302a;--code-bg:#2a2519}
+    body{box-shadow:0 1px 3px rgba(0,0,0,.5)}
+    pre{background:#0d0b07}
+  }
   *{box-sizing:border-box}
   html{background:var(--bg)}
   body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;max-width:780px;margin:2rem auto;background:var(--card);color:var(--fg);line-height:1.7;padding:2.5rem 2.75rem;border-radius:10px;box-shadow:0 1px 3px rgba(29,27,22,.08);border-top:3px solid var(--accent);-webkit-font-smoothing:antialiased}
   h1{font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:2.1rem;font-weight:700;margin:0 0 .4rem;letter-spacing:-.01em}
   h2{font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:1.2rem;font-weight:600;margin:2rem 0 .8rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
   p,li{color:var(--muted)}
-  a{color:var(--accent);text-decoration:none}
+  a{color:var(--accent)}
   a:hover{text-decoration:underline}
+  .src{font-size:.85em}
   pre{background:#1d1b16;color:#e7e1d5;border-radius:8px;padding:1.1rem 1.25rem;overflow-x:auto;font-size:.85rem;line-height:1.5}
-  code{background:#f0ece2;padding:.1em .35em;border-radius:4px;font-size:.9em;color:#1d1b16}
+  code{background:var(--code-bg);padding:.1em .35em;border-radius:4px;font-size:.9em;color:var(--fg)}
   hr{border:0;border-top:1px solid var(--line);margin:2rem 0}
   ul{padding-left:1.25rem}
   li{margin:.3rem 0}
@@ -47,9 +56,9 @@
 
 <h1>Mark44928</h1>
 <div class="badges">
-  <a href="https://github.com/Mark44928/Mark44928/actions/workflows/pages.yml"><img alt="Pages" src="https://github.com/Mark44928/Mark44928/actions/workflows/pages.yml/badge.svg"></a>
+ <a href="https://github.com/Mark44928/Mark44928/actions/workflows/pages.yml"><img alt="Pages" src="https://github.com/Mark44928/Mark44928/actions/workflows/pages.yml/badge.svg"></a>
 </div>
-<p>Systems tinkerer. Small, dependency-free tools for Termux and the terminal.</p>
+<p>Systems tinkerer. Small, dependency-free tools for Termux and the terminal — the front door to a 27-repo family of games, calculators, TUI tools, themes and web apps.</p>
 
 <p><a href="https://github.com/Mark44928">GitHub</a> · <a href="https://github.com/Mark44928?tab=repositories">All repositories</a></p>
 
@@ -57,54 +66,56 @@
 
 <h2>Games</h2>
 <ul>
-  <li><a href="https://mark44928.github.io/SnakTUI/">SnakTUI</a> — terminal Snake</li>
-  <li><a href="https://mark44928.github.io/GrubBlastersHTML/">Grub Blasters</a> — artillery game</li>
-  <li><a href="https://mark44928.github.io/LinuBirth/">LinuBirth</a> — birthday countdown</li>
-  <li><a href="https://mark44928.github.io/TuxMorph/">TuxMorph</a> — living ASCII Tux</li>
-  <li><a href="https://mark44928.github.io/Solvamath/">Solvamath</a> — math puzzles</li>
-  <li><a href="https://mark44928.github.io/PlusaChess/">PlusaChess</a> — terminal chess (C++ + FTXUI)</li>
-  <li><a href="https://mark44928.github.io/OhMyTux/">OhMyTux</a> — pipe anything, get roasted</li>
-  <li><a href="https://mark44928.github.io/OneShotAITux/">OneShotAITux</a> — one-shot keyless chat</li>
-  <li><a href="https://mark44928.github.io/KeylessChat/">KeylessChat</a> — free-model chat, no login</li>
+  <li><a href="https://mark44928.github.io/SnakTUI/">SnakTUI</a> · <a class="src" href="https://github.com/Mark44928/SnakTUI">source</a> — terminal Snake in Python + Textual: power-ups, fourteen themes, local leaderboard</li>
+  <li><a href="https://mark44928.github.io/Solvamath/">Solvamath</a> · <a class="src" href="https://github.com/Mark44928/Solvamath">source</a> — terminal math puzzles: eight puzzle families, four modes, streaks and hints</li>
+  <li><a href="https://mark44928.github.io/PlusaChess/">PlusaChess</a> · <a class="src" href="https://github.com/Mark44928/PlusaChess">source</a> — terminal chess in C++17 + FTXUI</li>
+  <li><a href="https://mark44928.github.io/GrubBlastersHTML/">Grub Blasters</a> · <a class="src" href="https://github.com/Mark44928/GrubBlastersHTML">source</a> — turn-based artillery game: 2–4 teams, destructible terrain, zero dependencies</li>
+  <li><a href="https://mark44928.github.io/LinuBirth/">LinuBirth</a> · <a class="src" href="https://github.com/Mark44928/LinuBirth">source</a> — the (pretty useless) countdown to Linus Torvalds' birthday, web + CLI</li>
+  <li><a href="https://mark44928.github.io/TuxMorph/">TuxMorph</a> · <a class="src" href="https://github.com/Mark44928/TuxMorph">source</a> — living ASCII Tux that reacts to load, RAM, battery and time of day</li>
+</ul>
+
+<h2>AI &amp; chat</h2>
+<ul>
+  <li><a href="https://mark44928.github.io/OhMyTux/">OhMyTux</a> · <a class="src" href="https://github.com/Mark44928/OhMyTux">source</a> — run a command, get roasted for the command and its output</li>
+  <li><a href="https://mark44928.github.io/OneShotAITux/">OneShotAITux</a> · <a class="src" href="https://github.com/Mark44928/OneShotAITux">source</a> — one-shot keyless chat: Tux answers, nothing else (<code>ohait</code>)</li>
+  <li><a href="https://mark44928.github.io/KeylessChat/">FreeChat</a> · <a class="src" href="https://github.com/Mark44928/KeylessChat">source</a> — AI chat with no login; free Kilo/AI Horde models or your own free-tier key (repo stays <code>KeylessChat</code>)</li>
 </ul>
 
 <h2>Calculators</h2>
 <ul>
-  <li><a href="https://mark44928.github.io/Plusalator/">Plusalator</a> — C++17 REPL</li>
-  <li><a href="https://mark44928.github.io/Pythonator/">Pythonator</a> — Python REPL</li>
-  <li><a href="https://mark44928.github.io/CalculaHTML/">CalculaHTML</a> — HTML PWA</li>
+  <li><a href="https://mark44928.github.io/Plusalator/">Plusalator</a> · <a class="src" href="https://github.com/Mark44928/Plusalator">source</a> — Qalculate-style calculator REPL in C++17, stdlib only, single binary</li>
+  <li><a href="https://mark44928.github.io/Pythonator/">Pythonator</a> · <a class="src" href="https://github.com/Mark44928/Pythonator">source</a> — pure-stdlib Python rewrite of Plusalator; no <code>eval()</code></li>
+  <li><a href="https://mark44928.github.io/CalculaHTML/">CalculaHTML</a> · <a class="src" href="https://github.com/Mark44928/CalculaHTML">source</a> — calculator PWA in a single HTML file</li>
 </ul>
 
-<h2>System</h2>
+<h2>Terminal tools</h2>
 <ul>
-  <li><a href="https://mark44928.github.io/Plusafetch/">Plusafetch</a> — system fetch</li>
-  <li><a href="https://mark44928.github.io/NoNameOS/">NoNameOS</a> — OS simulation</li>
-  <li><a href="https://mark44928.github.io/Passagen/">Passagen</a> — password generator</li>
-  <li><a href="https://mark44928.github.io/CorexTerm/">CorexTerm</a> — dev environment</li>
+  <li><a href="https://mark44928.github.io/plusafetch/">Plusafetch</a> · <a class="src" href="https://github.com/Mark44928/plusafetch">source</a> — modular C++23 system fetch for Termux; text and data only, no logo</li>
+  <li><a href="https://mark44928.github.io/Weatui/">Weatui</a> · <a class="src" href="https://github.com/Mark44928/Weatui">source</a> — friendly weather TUI on Open-Meteo: saved cities, 7-day forecast, no API key</li>
+  <li><a href="https://mark44928.github.io/Passagen/">Passagen</a> · <a class="src" href="https://github.com/Mark44928/Passagen">source</a> — dependency-free password generator: strong passwords, xkcd-style passphrases</li>
+  <li><a href="https://mark44928.github.io/NoNameOS/">NoNameOS</a> · <a class="src" href="https://github.com/Mark44928/NoNameOS">source</a> — a mini OS in your terminal: shell, games, commands, themes</li>
+  <li><a href="https://mark44928.github.io/CorexTerm/">CorexTerm</a> · <a class="src" href="https://github.com/Mark44928/CorexTerm">source</a> — modular dev environment; <code>corex fleet</code> catalogues the whole family</li>
 </ul>
 
 <h2>Themes</h2>
 <ul>
-  <li><a href="https://mark44928.github.io/Greenit/">Greenit</a> · <a href="https://mark44928.github.io/Bluney/">Bluney</a> · <a href="https://mark44928.github.io/Yellen/">Yellen</a></li>
-  <li><a href="https://mark44928.github.io/FlufflessPrompt/">Fluffless Prompt</a></li>
+  <li><a href="https://mark44928.github.io/Greenit/">Greenit</a> · <a class="src" href="https://github.com/Mark44928/Greenit">source</a> — green color scheme for Vim, Neovim, Emacs, Zsh, Fish and friends</li>
+  <li><a href="https://mark44928.github.io/Bluney/">Bluney</a> · <a class="src" href="https://github.com/Mark44928/Bluney">source</a> — blue color scheme for the same crowd</li>
+  <li><a href="https://mark44928.github.io/Yellen/">Yellen</a> · <a class="src" href="https://github.com/Mark44928/Yellen">source</a> — yellow color scheme for the same crowd</li>
+  <li><a href="https://mark44928.github.io/FlufflessPrompt/">Fluffless Prompt</a> · <a class="src" href="https://github.com/Mark44928/FlufflessPrompt">source</a> — a quiet Oh My Zsh theme: git state, clock, no glyph soup</li>
 </ul>
 
 <h2>Android</h2>
 <ul>
-  <li><a href="https://mark44928.github.io/Easy-Termux-Package-Manager/">pkg-manager</a></li>
-  <li><a href="https://mark44928.github.io/debloat-android-tv/">debloat-android-tv</a></li>
-  <li><a href="https://mark44928.github.io/android12-fastfetch/">android12-fastfetch</a></li>
-  <li><a href="https://mark44928.github.io/Android9-audios/">Android9-audios</a></li>
+  <li><a href="https://mark44928.github.io/Easy-Termux-Package-Manager/">Easy Termux Package Manager</a> · <a class="src" href="https://github.com/Mark44928/Easy-Termux-Package-Manager">source</a> — single-file bash package manager for Termux</li>
+  <li><a href="https://mark44928.github.io/android12-fastfetch/">android12-fastfetch</a> · <a class="src" href="https://github.com/Mark44928/android12-fastfetch">source</a> — fastfetch config tuned for Android 12 and Termux X11 desktops</li>
+  <li><a href="https://mark44928.github.io/Android9-audios/">Android9-audios</a> · <a class="src" href="https://github.com/Mark44928/Android9-audios">source</a> — 217 stock Android 9 ringtones, alarms and UI sounds (.ogg)</li>
+  <li><a href="https://mark44928.github.io/debloat-android-tv/">debloat-android-tv</a> · <a class="src" href="https://github.com/Mark44928/debloat-android-tv">source</a> — anti-bloatware list for Android TV boxes and sticks</li>
 </ul>
 
-<h2>Weather</h2>
+<h2>Web &amp; media</h2>
 <ul>
-  <li><a href="https://mark44928.github.io/Weatui/">Weatui</a></li>
-</ul>
-
-<h2>Media</h2>
-<ul>
-  <li><a href="https://mark44928.github.io/M3UonWeb/">M3UonWeb</a> — M3U/M3U8 + DASH player PWA</li>
+  <li><a href="https://mark44928.github.io/M3UonWeb/">M3UonWeb</a> · <a class="src" href="https://github.com/Mark44928/M3UonWeb">source</a> — play M3U/M3U8 playlists in the browser; offline PWA, nothing leaves your device</li>
 </ul>
 
 <footer>MIT · Termux + Linux</footer>
