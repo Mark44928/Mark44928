@@ -6,6 +6,10 @@ Systems tinkerer. Termux native. I build small, dependency-free tools for the te
 
 **[Project hub →](https://mark44928.github.io/Mark44928/)** · [GitHub](https://github.com/Mark44928)
 
+## My 2026 GitHub Wrapped
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Mark44928&theme=0)](https://git-wrapped.com/profiles/Mark44928)
+
 ## The family
 
 ### Games
