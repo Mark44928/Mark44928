@@ -2,7 +2,7 @@
 
 [![Pages](https://github.com/Mark44928/Mark44928/actions/workflows/pages.yml/badge.svg)](https://github.com/Mark44928/Mark44928/actions/workflows/pages.yml)
 
-Systems tinkerer. Termux native. I build small, dependency-free tools for the terminal and Android — a 27-repo family of games, calculators, TUI tools, themes and web apps.
+Systems tinkerer. Termux native. I build small tools for the terminal and Android — a 27-repo family of games, calculators, TUI tools, themes and web apps; a few TUIs lean on FTXUI or Textual.
 
 **[Project hub →](https://mark44928.github.io/Mark44928/)** · [GitHub](https://github.com/Mark44928)
 
@@ -33,7 +33,7 @@ Systems tinkerer. Termux native. I build small, dependency-free tools for the te
 ### Terminal tools
 - [Plusafetch](https://github.com/Mark44928/plusafetch) — modular C++23 system fetch for Termux; text and data only, no logo
 - [Weatui](https://github.com/Mark44928/Weatui) — friendly weather TUI on Open-Meteo: saved cities, 7-day forecast, no API key
-- [Passagen](https://github.com/Mark44928/Passagen) — dependency-free password generator: strong passwords, xkcd-style passphrases · [live](https://mark44928.github.io/Passagen/)
+- [Passagen](https://github.com/Mark44928/Passagen) — password generator: strong passwords, xkcd-style passphrases; stdlib core plus a JS web port · [live](https://mark44928.github.io/Passagen/)
 - [NoNameOS](https://github.com/Mark44928/NoNameOS) — a mini OS in your terminal: shell, games, commands, themes
 - [CorexTerm](https://github.com/Mark44928/CorexTerm) — modular dev environment; `corex fleet` catalogues the whole family
 
