@@ -2,7 +2,7 @@
 
 [![Pages](https://github.com/Mark44928/Mark44928/actions/workflows/pages.yml/badge.svg)](https://github.com/Mark44928/Mark44928/actions/workflows/pages.yml)
 
-Systems tinkerer. Termux native. I build small tools for the terminal and Android — a 27-repo family of games, calculators, TUI tools, themes and web apps; a few TUIs lean on FTXUI or Textual.
+Systems tinkerer. Termux native. I build small tools for the terminal and Android — a 28-repo family of games, calculators, TUI tools, themes and web apps; a few TUIs lean on FTXUI or Textual.
 
 **[Project hub →](https://mark44928.github.io/Mark44928/)** · [GitHub](https://github.com/Mark44928)
 
@@ -23,7 +23,7 @@ Systems tinkerer. Termux native. I build small tools for the terminal and Androi
 ### AI & chat
 - [OhMyTux](https://github.com/Mark44928/OhMyTux) — run a command, get roasted for the command and its output · [live](https://mark44928.github.io/OhMyTux/)
 - [OneShotAITux](https://github.com/Mark44928/OneShotAITux) — one-shot keyless chat: Tux answers, nothing else (`ohait`) · [live](https://mark44928.github.io/OneShotAITux/)
-- [FreeChat](https://github.com/Mark44928/KeylessChat) — AI chat with no login; free Kilo/AI Horde models or your own free-tier key · [live](https://mark44928.github.io/KeylessChat/)
+- [FreeChat](https://github.com/Mark44928/FreeChat) — AI chat with no login; free Kilo/AI Horde models or your own free-tier key · [live](https://mark44928.github.io/FreeChat/)
 
 ### Calculators
 - [Plusalator](https://github.com/Mark44928/Plusalator) — Qalculate-style calculator REPL in C++17, stdlib only, single binary
@@ -36,6 +36,7 @@ Systems tinkerer. Termux native. I build small tools for the terminal and Androi
 - [Passagen](https://github.com/Mark44928/Passagen) — password generator: strong passwords, xkcd-style passphrases; stdlib core plus a JS web port · [live](https://mark44928.github.io/Passagen/)
 - [NoNameOS](https://github.com/Mark44928/NoNameOS) — a mini OS in your terminal: shell, games, commands, themes
 - [CorexTerm](https://github.com/Mark44928/CorexTerm) — modular dev environment; `corex fleet` catalogues the whole family
+- [githubfetch](https://github.com/Mark44928/githubfetch) — single-file C11 GitHub CLI fetcher: profiles, repos and events over curl, no C dependencies · [live](https://mark44928.github.io/githubfetch/)
 
 ### Themes
 - [Greenit](https://github.com/Mark44928/Greenit) — green color scheme for Vim, Neovim, Emacs, Zsh, Fish and friends
@@ -51,6 +52,7 @@ Systems tinkerer. Termux native. I build small tools for the terminal and Androi
 
 ### Web & media
 - [M3UonWeb](https://github.com/Mark44928/M3UonWeb) — play M3U/M3U8 playlists in the browser; offline PWA, nothing leaves your device · [live](https://mark44928.github.io/M3UonWeb/)
+- [HovePage](https://github.com/Mark44928/HovePage) — customizable homepage/new-tab PWA: clock, search, weather, bookmarks, to-do and notes, ~19 widgets, works offline · [live](https://mark44928.github.io/HovePage/)
 
 ## How I build
 
