@@ -2,7 +2,7 @@
 
 [![Pages](https://github.com/Mark44928/Mark44928/actions/workflows/pages.yml/badge.svg)](https://github.com/Mark44928/Mark44928/actions/workflows/pages.yml)
 
-Systems tinkerer. Termux native. I build small tools for the terminal and Android — a 28-repo family of games, calculators, TUI tools, themes and web apps; a few TUIs lean on FTXUI or Textual.
+Systems tinkerer. Termux native. I build small tools for the terminal and Android — a 29-repo family of games, calculators, TUI tools, themes and web apps; a few TUIs lean on FTXUI or Textual.
 
 **[Project hub →](https://mark44928.github.io/Mark44928/)** · [GitHub](https://github.com/Mark44928)
 
@@ -24,6 +24,7 @@ Systems tinkerer. Termux native. I build small tools for the terminal and Androi
 - [OhMyTux](https://github.com/Mark44928/OhMyTux) — run a command, get roasted for the command and its output · [live](https://mark44928.github.io/OhMyTux/)
 - [OneShotAITux](https://github.com/Mark44928/OneShotAITux) — one-shot keyless chat: Tux answers, nothing else (`ohait`) · [live](https://mark44928.github.io/OneShotAITux/)
 - [FreeChat](https://github.com/Mark44928/FreeChat) — AI chat with no login; free Kilo/AI Horde models or your own free-tier key · [live](https://mark44928.github.io/FreeChat/)
+- [FreeChatTUI](https://github.com/Mark44928/FreeChatTUI) — the same FreeChat as a full terminal client, plus direct-only NVIDIA NIM, SambaNova and a custom endpoint · [live](https://mark44928.github.io/FreeChatTUI/)
 
 ### Calculators
 - [Plusalator](https://github.com/Mark44928/Plusalator) — Qalculate-style calculator REPL in C++17, stdlib only, single binary
