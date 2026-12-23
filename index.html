@@ -49,6 +49,10 @@
   img{max-width:100%}
   .badges{margin:.5rem 0 1rem}
   .badges img{vertical-align:middle}
+  .featured{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.8rem;margin:1.4rem 0 .2rem}
+  .featured a{display:block;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--code-bg);text-decoration:none}
+  .featured img{display:block;width:100%;height:auto}
+  .featured span{display:block;padding:.45rem .7rem;color:var(--fg);font-weight:600;font-size:.9rem}
   @media(max-width:600px){body{margin:0;border-radius:0;padding:1.5rem}}
 </style>
 </head>
@@ -61,6 +65,13 @@
 <p>Systems tinkerer. Small tools for Termux and the terminal — the front door to a 29-repo family of games, calculators, TUI tools, themes and web apps; a few TUIs lean on FTXUI or Textual.</p>
 
 <p><a href="https://github.com/Mark44928">GitHub</a> · <a href="https://github.com/Mark44928?tab=repositories">All repositories</a></p>
+
+<div class="featured">
+ <a href="https://mark44928.github.io/plusafetch/"><img src="https://github.com/Mark44928/Plusafetch/raw/main/docs/screenshot.png" alt="Plusafetch — system fetch"><span>Plusafetch</span></a>
+ <a href="https://mark44928.github.io/Weatui/"><img src="https://github.com/Mark44928/Weatui/raw/main/docs/screenshot-weather.png" alt="Weatui — weather TUI"><span>Weatui</span></a>
+ <a href="https://mark44928.github.io/GrubBlastersHTML/"><img src="https://github.com/Mark44928/GrubBlastersHTML/raw/main/docs/screenshot-menu.png" alt="Grub Blasters — artillery game"><span>Grub Blasters</span></a>
+ <a href="https://mark44928.github.io/SnakTUI/"><img src="https://github.com/Mark44928/SnakTUI/raw/main/docs/menu.png" alt="SnakTUI — terminal Snake"><span>SnakTUI</span></a>
+</div>
 
 <hr>
 
