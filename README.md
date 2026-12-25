@@ -25,6 +25,7 @@ Systems tinkerer. Termux native. I build small tools for the terminal and Androi
 - [OneShotAITux](https://github.com/Mark44928/OneShotAITux) — one-shot keyless chat: Tux answers, nothing else (`ohait`) · [live](https://mark44928.github.io/OneShotAITux/)
 - [FreeChat](https://github.com/Mark44928/FreeChat) — AI chat with no login; free Kilo/AI Horde models or your own free-tier key · [live](https://mark44928.github.io/FreeChat/)
 - [FreeChatTUI](https://github.com/Mark44928/FreeChatTUI) — the same FreeChat as a full terminal client, plus direct-only NVIDIA NIM, SambaNova and a custom endpoint · [live](https://mark44928.github.io/FreeChatTUI/)
+- [FreeCodeTUI](https://github.com/Mark44928/FreeCodeTUI) — FreeChat's coding sibling: a terminal AI coding agent with workspace tools, edit/run/test flow, permission modes, memory and context compaction · [live](https://mark44928.github.io/FreeCodeTUI/)
 
 ### Calculators
 - [Plusalator](https://github.com/Mark44928/Plusalator) — Qalculate-style calculator REPL in C++17, stdlib only, single binary
