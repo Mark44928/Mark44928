@@ -34,10 +34,9 @@ Systems tinkerer. Termux native. I build small tools for the terminal and Androi
 
 ### Terminal tools
 - [Plusafetch](https://github.com/Mark44928/plusafetch) — modular C++23 system fetch for Termux; text and data only, no logo
-- [Weatui](https://github.com/Mark44928/Weatui) — friendly weather TUI + Weatui Web on Open-Meteo: saved cities, air quality, 7-day/hourly forecast, themes, compare and The Channel · [live](https://mark44928.github.io/Weatui/web/)
+- [Weatui](https://github.com/Mark44928/Weatui) — friendly weather TUI + Weatui Web on Open-Meteo: saved cities, air quality, 7-day/hourly forecast, themes, compare and The Channel · [live](https://mark44928.github.io/Weatui/)
 - [Passagen](https://github.com/Mark44928/Passagen) — password generator: strong passwords, xkcd-style passphrases; stdlib core plus a JS web port · [live](https://mark44928.github.io/Passagen/)
 - [NoNameOS](https://github.com/Mark44928/NoNameOS) — a mini OS in your terminal: shell, games, commands, themes
-- [CorexTerm](https://github.com/Mark44928/CorexTerm) — modular dev environment; `corex fleet` catalogues the whole family
 - [githubfetch](https://github.com/Mark44928/githubfetch) — single-file C11 GitHub CLI fetcher: profiles, repos and events over curl, no C dependencies · [live](https://mark44928.github.io/githubfetch/)
 
 ### Themes
