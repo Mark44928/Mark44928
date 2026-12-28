@@ -17,8 +17,8 @@ Systems tinkerer. Termux native. I build small tools for the terminal and Androi
 - [Solvamath](https://github.com/Mark44928/Solvamath) — terminal math puzzles: eight puzzle families, four modes, streaks and hints · [live](https://mark44928.github.io/Solvamath/)
 - [PlusaChess](https://github.com/Mark44928/PlusaChess) — terminal chess in C++17 + FTXUI, plus a full browser version: drag/click chess, bots, puzzles, Stockfish analysis, Kilo AI and Board UX · [play](https://mark44928.github.io/PlusaChess/)
 - [Grub Blasters](https://github.com/Mark44928/GrubBlastersHTML) — turn-based artillery game, zero dependencies · [play](https://mark44928.github.io/GrubBlastersHTML/)
-- [LinuBirth](https://github.com/Mark44928/LinuBirth) — the (pretty useless) countdown to Linus Torvalds' birthday, web + CLI · [live](https://mark44928.github.io/LinuBirth/)
-- [TuxMorph](https://github.com/Mark44928/TuxMorph) — living ASCII Tux that reacts to load, RAM, battery and time of day · [live](https://mark44928.github.io/TuxMorph/)
+- [LinuBirth](https://github.com/Mark44928/LinuBirth) — the (pretty useless) countdown to Linus Torvalds' birthday, web + CLI · [live](https://mark44928.github.io/LinuBirth/) · archived
+- [TuxMorph](https://github.com/Mark44928/TuxMorph) — living ASCII Tux that reacts to load, RAM, battery and time of day · [live](https://mark44928.github.io/TuxMorph/) · archived
 
 ### AI & chat
 - [OhMyTux](https://github.com/Mark44928/OhMyTux) — run a command, get roasted for the command and its output · [live](https://mark44928.github.io/OhMyTux/)
@@ -30,7 +30,7 @@ Systems tinkerer. Termux native. I build small tools for the terminal and Androi
 ### Calculators
 - [Plusalator](https://github.com/Mark44928/Plusalator) — Qalculate-style calculator REPL in C++17, stdlib only, single binary
 - [Pythonator](https://github.com/Mark44928/Pythonator) — pure-stdlib Python rewrite of Plusalator; no `eval()`
-- [CalculaHTML](https://github.com/Mark44928/CalculaHTML) — calculator PWA in a single HTML file · [live](https://mark44928.github.io/CalculaHTML/)
+- [CalculaHTML](https://github.com/Mark44928/CalculaHTML) — calculator PWA in a single HTML file · [live](https://mark44928.github.io/CalculaHTML/) · archived
 
 ### Terminal tools
 - [Plusafetch](https://github.com/Mark44928/plusafetch) — modular C++23 system fetch for Termux; text and data only, no logo
@@ -40,10 +40,10 @@ Systems tinkerer. Termux native. I build small tools for the terminal and Androi
 - [githubfetch](https://github.com/Mark44928/githubfetch) — single-file C11 GitHub CLI fetcher: profiles, repos and events over curl, no C dependencies · [live](https://mark44928.github.io/githubfetch/)
 
 ### Themes
-- [Greenit](https://github.com/Mark44928/Greenit) — green color scheme for Vim, Neovim, Emacs, Zsh, Fish and friends
-- [Bluney](https://github.com/Mark44928/Bluney) — blue color scheme for the same crowd
-- [Yellen](https://github.com/Mark44928/Yellen) — yellow color scheme for the same crowd
-- [Fluffless Prompt](https://github.com/Mark44928/FlufflessPrompt) — a quiet Oh My Zsh theme: git state, clock, no glyph soup
+- [Greenit](https://github.com/Mark44928/Greenit) — green color scheme for Vim, Neovim, Emacs, Zsh, Fish and friends · archived
+- [Bluney](https://github.com/Mark44928/Bluney) — blue color scheme for the same crowd · archived
+- [Yellen](https://github.com/Mark44928/Yellen) — yellow color scheme for the same crowd · archived
+- [Fluffless Prompt](https://github.com/Mark44928/FlufflessPrompt) — a quiet Oh My Zsh theme: git state, clock, no glyph soup · archived
 
 ### Android
 - [Easy Termux Package Manager](https://github.com/Mark44928/Easy-Termux-Package-Manager) — single-file bash package manager for Termux
@@ -53,7 +53,7 @@ Systems tinkerer. Termux native. I build small tools for the terminal and Androi
 
 ### Web & media
 - [M3UonWeb](https://github.com/Mark44928/M3UonWeb) — play M3U/M3U8 playlists in the browser; offline PWA, nothing leaves your device · [live](https://mark44928.github.io/M3UonWeb/)
-- [HovePage](https://github.com/Mark44928/HovePage) — customizable homepage/new-tab PWA: clock, search, weather, bookmarks, to-do and notes, ~19 widgets, works offline · [live](https://mark44928.github.io/HovePage/)
+- [HovePage](https://github.com/Mark44928/HovePage) — customizable homepage/new-tab PWA: clock, search, weather, bookmarks, to-do and notes, ~19 widgets, works offline · [live](https://mark44928.github.io/HovePage/) · archived
 
 ## How I build
 
