@@ -55,6 +55,11 @@
   .featured span{display:block;padding:.45rem .7rem;color:var(--fg);font-weight:600;font-size:.9rem}
   @media(max-width:600px){body{margin:0;border-radius:0;padding:1.5rem}}
 </style>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mark44928">
+<script>if("serviceWorker" in navigator){addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));}</script>
 </head>
 <body>
 

@@ -20,7 +20,7 @@ check:
 	@missing=0; \
 	for href in $$(grep -oE 'href="[^"]+"' index.html | sed 's/href="//;s/"//'); do \
 		case "$$href" in \
-			http*|mailto:*|assets/*|logos/*|docs/*|*.svg|*.png|*.css|*.js|\#*) ;; \
+			http*|mailto:*|assets/*|logos/*|docs/*|*.svg|*.png|*.css|*.js|*.webmanifest|\#*) ;; \
 			*) echo "suspicious href: $$href"; missing=1 ;; \
 		esac; \
 	done; \
