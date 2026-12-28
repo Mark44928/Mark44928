@@ -15,7 +15,7 @@ Systems tinkerer. Termux native. I build small tools for the terminal and Androi
 ### Games
 - [SnakTUI](https://github.com/Mark44928/SnakTUI) — terminal Snake in Python + Textual: power-ups, fourteen themes, local leaderboard · [live](https://mark44928.github.io/SnakTUI/)
 - [Solvamath](https://github.com/Mark44928/Solvamath) — terminal math puzzles: eight puzzle families, four modes, streaks and hints · [live](https://mark44928.github.io/Solvamath/)
-- [PlusaChess](https://github.com/Mark44928/PlusaChess) — terminal chess in C++17 + FTXUI
+- [PlusaChess](https://github.com/Mark44928/PlusaChess) — terminal chess in C++17 + FTXUI, plus a full browser version: drag/click chess, bots, puzzles, Stockfish analysis, Kilo AI and Board UX · [play](https://mark44928.github.io/PlusaChess/)
 - [Grub Blasters](https://github.com/Mark44928/GrubBlastersHTML) — turn-based artillery game, zero dependencies · [play](https://mark44928.github.io/GrubBlastersHTML/)
 - [LinuBirth](https://github.com/Mark44928/LinuBirth) — the (pretty useless) countdown to Linus Torvalds' birthday, web + CLI · [live](https://mark44928.github.io/LinuBirth/)
 - [TuxMorph](https://github.com/Mark44928/TuxMorph) — living ASCII Tux that reacts to load, RAM, battery and time of day · [live](https://mark44928.github.io/TuxMorph/)
@@ -34,7 +34,7 @@ Systems tinkerer. Termux native. I build small tools for the terminal and Androi
 
 ### Terminal tools
 - [Plusafetch](https://github.com/Mark44928/plusafetch) — modular C++23 system fetch for Termux; text and data only, no logo
-- [Weatui](https://github.com/Mark44928/Weatui) — friendly weather TUI on Open-Meteo: saved cities, 7-day forecast, no API key
+- [Weatui](https://github.com/Mark44928/Weatui) — friendly weather TUI + Weatui Web on Open-Meteo: saved cities, air quality, 7-day/hourly forecast, themes, compare and The Channel · [live](https://mark44928.github.io/Weatui/web/)
 - [Passagen](https://github.com/Mark44928/Passagen) — password generator: strong passwords, xkcd-style passphrases; stdlib core plus a JS web port · [live](https://mark44928.github.io/Passagen/)
 - [NoNameOS](https://github.com/Mark44928/NoNameOS) — a mini OS in your terminal: shell, games, commands, themes
 - [CorexTerm](https://github.com/Mark44928/CorexTerm) — modular dev environment; `corex fleet` catalogues the whole family
