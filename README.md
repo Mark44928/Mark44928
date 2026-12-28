@@ -28,7 +28,7 @@ Systems tinkerer. Termux native. I build small tools for the terminal and Androi
 - [FreeCodeTUI](https://github.com/Mark44928/FreeCodeTUI) — FreeChat's coding sibling: a terminal AI coding agent with workspace tools, edit/run/test flow, permission modes, memory and context compaction · [live](https://mark44928.github.io/FreeCodeTUI/)
 
 ### Calculators
-- [Plusalator](https://github.com/Mark44928/Plusalator) — Qalculate-style calculator REPL in C++17, stdlib only, single binary
+- [Plusalator](https://github.com/Mark44928/Plusalator) — Qalculate-style calculator REPL in C++17, stdlib only, single binary · archived — moved to Pythonator
 - [Pythonator](https://github.com/Mark44928/Pythonator) — pure-stdlib Python rewrite of Plusalator; no `eval()`
 - [CalculaHTML](https://github.com/Mark44928/CalculaHTML) — calculator PWA in a single HTML file · [live](https://mark44928.github.io/CalculaHTML/) · archived
 
@@ -47,7 +47,7 @@ Systems tinkerer. Termux native. I build small tools for the terminal and Androi
 
 ### Android
 - [Easy Termux Package Manager](https://github.com/Mark44928/Easy-Termux-Package-Manager) — single-file bash package manager for Termux
-- [android12-fastfetch](https://github.com/Mark44928/android12-fastfetch) — fastfetch config tuned for Android 12 and Termux X11 desktops
+- [android12-fastfetch](https://github.com/Mark44928/android12-fastfetch) — fastfetch config tuned for Android 12 and Termux X11 desktops · archived
 - [Android9-audios](https://github.com/Mark44928/Android9-audios) — 217 stock Android 9 ringtones, alarms and UI sounds (.ogg)
 - [debloat-android-tv](https://github.com/Mark44928/debloat-android-tv) — anti-bloatware list for Android TV boxes and sticks
 
